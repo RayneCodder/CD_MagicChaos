@@ -1,0 +1,12 @@
+cat > .gitignore << 'EOF'
+# Ignorar todo
+*
+
+# Excepciones - solo subir esto
+!.gitignore
+!*.uproject
+!Source/
+!Source/**
+!Config/
+!Config/**
+EOF
